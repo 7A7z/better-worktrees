@@ -7,11 +7,19 @@ A Bun-based TypeScript CLI for creating git worktrees and copying env files from
 This CLI uses Bun at runtime, so Bun must be installed on your machine before you use `better-worktrees`.
 
 ```bash
+bun add -g better-worktrees
+```
+
+After installing, the command is available as `better-worktrees`.
+
+## Local development
+
+```bash
 bun install
 bun link
 ```
 
-After linking, the command is available as `better-worktrees`.
+That links your local project so you can test `better-worktrees` on your own machine while developing it.
 
 ## Usage
 
@@ -36,3 +44,7 @@ better-worktrees fix/api ../wt/api-fix --base main --env all
 - `--env auto` copies `.env.local` if it exists in the main worktree, otherwise `.env`.
 - `--env all` copies both `.env.local` and `.env` when they exist.
 - The default target path is a sibling folder named like `<repo-name>-<branch>`.
+
+## Runtime requirement
+
+- Bun is required to run this CLI, even after global installation.

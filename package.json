@@ -2,10 +2,24 @@
   "name": "better-worktrees",
   "version": "0.1.0",
   "description": "Bun-based TypeScript CLI for creating git worktrees and copying env files.",
+  "keywords": [
+    "git",
+    "worktree",
+    "cli",
+    "bun",
+    "typescript"
+  ],
+  "license": "MIT",
   "type": "module",
   "bin": {
     "better-worktrees": "./src/cli.ts"
   },
+  "files": [
+    "src",
+    "README.md",
+    "HOW_IT_WORKS.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "bun run src/cli.ts",
     "dev": "bun run src/cli.ts",
